@@ -1,0 +1,32 @@
+{
+  "name": "Geralt AutoRun",
+  "version": "1.0.4",
+  "status": "RELEASE",
+  "game": "The Witcher 3 Remastered 5.01 and 5.02 DX12",
+  "numeric_exe_version": [
+    "5.0.16.41566",
+    "5.0.17.31492"
+  ],
+  "runtime_dependencies": [],
+  "implementation": "ordinary script annotations; no native wrapping",
+  "script": "modGeraltAutoRun/content/scripts/local/geralt_autorun.ws",
+  "script_sha256": "649c98273e342cda27113e56e829451160b666a51ebb5c4b0d7757ba10be947b",
+  "binding": "IK_Equals=(Action=GARToggle,State=Axis,Value=1)",
+  "game_test": "1.0.3 accepted on 5.01; user reports normal gameplay after updating to 5.02. 1.0.4 ships the identical script.",
+  "installation_dependency": "Built-in Windows PowerShell; no runtime external program",
+  "setup": "Extract GeraltAutoRun inside the game folder; nearby game auto-detection, graphical folder picker fallback",
+  "native_wrappers": false,
+  "contexts": [
+    "Exploration",
+    "Horse",
+    "Boat",
+    "Swimming"
+  ],
+  "boat_maximum_gear_verified": true,
+  "diagnostics": "OFF by default; optional garboatdiag(1) for troubleshooting",
+  "installer_revision": 5,
+  "horse_maximum_gait": "USER_CONFIRMED_0.2.2",
+  "boat_route_parameter": "Gameplay/BoatCamera: BoatLocalSpaceCamera; previous value restored on stop/neutral/dismount/game end",
+  "swimming": "USER_CONFIRMED surface swimming; underwater excluded",
+  "release_core": "Four movement modes; jump, radial menu and mounted start fixes."
+}

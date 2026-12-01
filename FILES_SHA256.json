@@ -1,0 +1,11 @@
+{
+  "modGeraltAutoRun/content/scripts/local/geralt_autorun.ws": "649c98273e342cda27113e56e829451160b666a51ebb5c4b0d7757ba10be947b",
+  "Manage.ps1": "8754ff450b4b4a564945c7896ccd14d6fb2191911b06a002e703e346c6527ee0",
+  "INSTALL.cmd": "1c7c6e36b2b97b5dea70ea74692c6d94fcc455e754c5c4953d70706e3afb4c38",
+  "UNINSTALL.cmd": "e729a73a34bcf6145721532c7c2b453a658786beba57a996c8694149ab811e60",
+  "input.settings.fragment": "88abf957c3612d4125f1157ca1cec36ec4584ccab6ca9877c97e7930ff321f02",
+  "manifest.json": "6caa9fa3fdb8e886e85027a131ac50649361331a9f3b4295ecbc0bffde340d2d",
+  "README_EN.md": "1a50c5c9b4f20272c538ef34506cb3a714db6fda5d6bf687fc29fb0222c093cd",
+  "README_RU.md": "36b87b836052545a13788ad3d0a98348fdf02710367114abbd0b6e0022d4958e",
+  "CREDITS.md": "305a05aca421860309fae39376e171881b10dd395fbbcc8aa9f1ae961de03085"
+}

@@ -1,0 +1,11 @@
+[Exploration]
+IK_Equals=(Action=GARToggle,State=Axis,Value=1)
+
+[Horse]
+IK_Equals=(Action=GARToggle,State=Axis,Value=1)
+
+[Boat]
+IK_Equals=(Action=GARToggle,State=Axis,Value=1)
+
+[Swimming]
+IK_Equals=(Action=GARToggle,State=Axis,Value=1)
