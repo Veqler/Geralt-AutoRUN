@@ -1,0 +1,7 @@
+Geralt AutoRun 1.0.5
+
+Changes since 1.0.4:
+- Added a reproducible release ZIP build from the tagged GitHub source.
+- Clarified installation requirements and documented how to rebuild the ZIP.
+- Gameplay, key bindings, and installer code are unchanged.
+- Supports Remastered DX12 5.01 and the verified Steam 5.02 build.

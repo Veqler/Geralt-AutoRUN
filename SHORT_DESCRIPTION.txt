@@ -1,0 +1,1 @@
+Packaging and documentation update with a reproducible ZIP. Keeps the same AutoRun gameplay and installer for The Witcher 3 Remastered DX12 5.01 and Steam 5.02.

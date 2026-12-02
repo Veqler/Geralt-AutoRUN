@@ -1,6 +1,6 @@
 {
   "name": "Geralt AutoRun",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "status": "RELEASE",
   "game": "The Witcher 3 Remastered 5.01 and 5.02 DX12",
   "numeric_exe_version": [
@@ -12,7 +12,7 @@
   "script": "modGeraltAutoRun/content/scripts/local/geralt_autorun.ws",
   "script_sha256": "649c98273e342cda27113e56e829451160b666a51ebb5c4b0d7757ba10be947b",
   "binding": "IK_Equals=(Action=GARToggle,State=Axis,Value=1)",
-  "game_test": "1.0.3 accepted on 5.01; user reports normal gameplay after updating to 5.02. 1.0.4 ships the identical script.",
+  "game_test": "The 1.0.4 gameplay script was reported working on Steam 5.02. Version 1.0.5 ships the same script and installer.",
   "installation_dependency": "Built-in Windows PowerShell; no runtime external program",
   "setup": "Extract GeraltAutoRun inside the game folder; nearby game auto-detection, graphical folder picker fallback",
   "native_wrappers": false,
